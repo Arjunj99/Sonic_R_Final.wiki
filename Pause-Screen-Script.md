@@ -1,1 +1,2 @@
-:)
+I was in charge of the scripts for all the menus and UI in general, the most complex being the script for the pause screen. 
+There are 3 Main sections of the pause screen script: having the menu show up when paused/disappearing when unpaused, selecting from the different options and executing what they do, and showing which option is selected visually.
