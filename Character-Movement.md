@@ -75,13 +75,6 @@ Thus, you will need the following methods...
 **Method Description:** Checks what terrain and layer you are currently on, and changes you max speed based on that.
 
 
-### **Method Name:** Set Input Axis
-
-**Data Type:** Private Void
-
-**Method Description:** Regulates a controller Input for script-wide access.
-
-
 ### **Method Name:** Check for Invert
 
 **Data Type:** Private Void
